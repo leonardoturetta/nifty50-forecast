@@ -1,0 +1,7 @@
+# Raw NSE and Yahoo files: fetch.py downloads them again
+data/*
+!data/output.txt
+!data/result.json
+__pycache__/
+.pytest_cache/
+.DS_Store
