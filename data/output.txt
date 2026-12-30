@@ -1,0 +1,80 @@
+PAST REVIEWS
+  Mar 2025: MATCH (127 days)
+    got {'in': {'JIOFIN', 'ETERNAL'}, 'out': {'BPCL', 'BRITANNIA'}}
+    actual {'in': {'JIOFIN', 'ETERNAL'}, 'out': {'BPCL', 'BRITANNIA'}}
+    Nifty 100 out ['IRCTC', 'ATGL', 'NHPC', 'BHEL', 'UNIONBANK'] in ['HINDZINC', 'HYUNDAI', 'BAJAJHFL', 'SWIGGY', 'CGPOWER']
+  Sep 2025: MATCH (123 days)
+    got {'in': {'MAXHEALTH', 'INDIGO'}, 'out': {'HEROMOTOCO', 'INDUSINDBK'}}
+    actual {'in': {'MAXHEALTH', 'INDIGO'}, 'out': {'HEROMOTOCO', 'INDUSINDBK'}}
+    Nifty 100 out ['INDUSINDBK', 'HEROMOTOCO', 'SWIGGY', 'ICICIPRULI', 'DABUR'] in ['HINDZINC', 'SOLARINDS', 'MAZDOCK', 'MAXHEALTH', 'ENRIN']
+  Mar 2026: MATCH (123 days)
+    got {'in': set(), 'out': set()}
+    actual {'in': set(), 'out': set()}
+    Nifty 100 out ['NAUKRI', 'BAJAJHFL', 'JSWENERGY', 'HAVELLS', 'ICICIGI'] in ['TMCV', 'TATACAP', 'MUTHOOTFIN', 'HDFCAMC', 'CUMMINSIND']
+  Sep 2026: MATCH (123 days)
+    got {'in': {'BSE'}, 'out': {'WIPRO'}}
+    actual {'in': {'BSE'}, 'out': {'WIPRO'}}
+    Nifty 100 out ['SHREECEM', 'RECLTD', 'LODHA', 'INDHOTEL', 'UNITDSPR'] in ['VAML', 'BSE', 'POWERINDIA', 'IDEA', 'POLYCAB']
+  review     symbol    nse     mine  error
+Mar 2025    ETERNAL 169837 169711.0  -0.07
+Mar 2025     JIOFIN 104387 104709.0   0.31
+Mar 2025       BPCL  60928  61038.0   0.18
+Mar 2025  BRITANNIA  64151  64223.0   0.11
+Mar 2025     INDIGO  86688  86802.0   0.13
+Mar 2025        HAL  82993  83068.0   0.09
+Mar 2025 HEROMOTOCO  64181  64231.0   0.08
+Mar 2025  EICHERMOT  66764  66912.0   0.22
+Sep 2025 HEROMOTOCO  52336  52359.0   0.04
+Sep 2025 INDUSINDBK  55270  55317.0   0.09
+Sep 2025     INDIGO 113908 102343.0 -10.15
+Sep 2025  MAXHEALTH  84555  84555.0   0.00
+Sep 2025        HAL  82531  82561.0   0.04
+Sep 2025   DIVISLAB  78577  78562.0  -0.02
+Sep 2025   ADANIENT  62665  62262.0  -0.64
+Sep 2025 APOLLOHOSP  69203  69241.0   0.05
+Sep 2026        BSE 140879 140879.0  -0.00
+Sep 2026      WIPRO  55930  55780.0  -0.27
+Sep 2026   TVSMOTOR  84566  84566.0   0.00
+Sep 2026   DIVISLAB  82930  82920.0  -0.01
+Sep 2026   HDFCLIFE  65666  66088.0   0.64
+Sep 2026 TATACONSUM  73054  73054.0   0.00
+  average gap to NSE's figures 0.60%, worst 10.15%
+
+FORECAST from 102 days to 2026-12-29: [('DIVISLAB', 'MAXHEALTH'), ('TVSMOTOR', 'HDFCLIFE'), ('HAL', 'TMPV')]
+  Nifty 100 out {'MAZDOCK': 138, 'GODREJCP': 131, 'AMBUJACEM': 124, 'MAXHEALTH': 122, 'VEDL': 120} in {'JPL': 2, 'BHEL': 65, 'GROWW': 80, 'LAURUSLABS': 87, 'INDIANB': 89}
+  other Nifty 50 members past rank 105: {'DRREDDY': 111, 'TATACONSUM': 113, 'TMPV': 109}
+  biggest outsiders: {'DIVISLAB': 129321.0, 'TVSMOTOR': 100129.0, 'HAL': 94406.0, 'TMCV': 90524.0, 'LAURUSLABS': 85197.0, 'ADANIPOWER': 83070.0, 'CHOLAFIN': 75877.0, 'MOTHERSON': 71873.0}
+  smallest members: {'HDFCLIFE': 59555.0, 'TMPV': 60238.0, 'TATACONSUM': 68647.0, 'JIOFIN': 73941.0, 'MAXHEALTH': 74195.0, 'DRREDDY': 77331.0, 'SBILIFE': 78819.0, 'CIPLA': 79446.0}
+    TVSMOTOR vs HDFCLIFE: 1.68x
+    HAL vs TMPV: 1.57x
+    TMCV vs TATACONSUM: 1.32x
+    LAURUSLABS vs JIOFIN: 1.15x
+days left 22 
+ in: {'DIVISLAB': 1.0, 'TVSMOTOR': 1.0, 'HAL': 0.992, 'LAURUSLABS': 0.001} 
+ out: {'TMPV': 1.0, 'HDFCLIFE': 1.0, 'MAXHEALTH': 0.992} 
+ exact: {'in DIVISLAB, HAL, TVSMOTOR / out HDFCLIFE, MAXHEALTH, TMPV': 0.992, 'in DIVISLAB, TVSMOTOR / out HDFCLIFE, TMPV': 0.008, 'in DIVISLAB, LAURUSLABS, TVSMOTOR / out HDFCLIFE, MAXHEALTH, TMPV': 0.001} 
+ joins Nifty 100: {'JPL': 1.0, 'BHEL': 1.0, 'GROWW': 1.0, 'LAURUSLABS': 1.0, 'LENSKART': 0.901, 'LODHA': 0.074, 'INDIANB': 0.017, 'INDHOTEL': 0.007}
+
+PRICE vs NIFTY 50 (%)
+   side     symbol     notice  60 days before notice  notice to change  20 days after
+  added SHRIRAMFIN 2024-02-28                   13.5               0.8            2.0
+removed        UPL 2024-02-28                  -20.5              -5.0            8.8
+  added      TRENT 2024-08-23                   38.8               6.9            0.3
+  added        BEL 2024-08-23                   -2.4              -9.1           -1.0
+removed        LTM 2024-08-23                    6.5               3.1            3.2
+removed   DIVISLAB 2024-08-23                    1.9               6.6           14.6
+  added    ETERNAL 2025-02-21                  -12.8             -13.5            9.3
+  added     JIOFIN 2025-02-21                  -24.7              -6.6           11.8
+removed       BPCL 2025-02-21                   -8.9               6.1            8.9
+removed  BRITANNIA 2025-02-21                    3.5              -3.2            8.9
+  added     INDIGO 2025-08-22                   14.2              -5.3           -3.7
+  added  MAXHEALTH 2025-08-22                    8.6              -9.1            1.1
+removed HEROMOTOCO 2025-08-22                   14.6               7.1           -1.0
+removed INDUSINDBK 2025-08-22                   -7.9              -3.9            5.5
+  added        BSE 2026-08-10                  -14.2              -3.7            8.4
+removed      WIPRO 2026-08-10                   -5.1              -8.5           20.1
+        60 days before notice        notice to change        20 days after       
+                         mean median             mean median          mean median
+side                                                                             
+added                     2.6    3.1             -4.9   -6.0           3.5    1.6
+removed                  -2.0   -1.6              0.3   -0.0           8.6    8.8
