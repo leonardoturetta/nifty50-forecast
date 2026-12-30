@@ -4,6 +4,8 @@ By Leonardo Turetta
 
 Index funds must buy what joins the Nifty 50 and sell what leaves. The rules and the data are public, so the change can be worked out before NSE announces it. The guess is in [FORECAST.md](FORECAST.md).
 
+![Outsiders against the 1.5 times test](chart.png)
+
 ## How it works
 
 1. **Free-float value.** NSE's daily market cap for each stock, times the share of it that trades freely (from NSE's monthly index files), averaged over six months.
